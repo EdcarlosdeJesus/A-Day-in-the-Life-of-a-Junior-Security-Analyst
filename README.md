@@ -327,16 +327,20 @@ The following evidence was collected during the investigation:
 
 - Initial security alert
 <img src="https://github.com/user-attachments/assets/6a0b30bc-761d-4934-bc85-c033aecf1062 " width="500"/>
+
   
 - Malicious IP identification
 <img src="https://github.com/user-attachments/assets/c782407d-1ff2-4297-a699-bc9506953aa7" width="500"/>
+
  
 - Authentication activity
 <img src="https://github.com/user-attachments/assets/294b27fd-612f-4317-af58-3552656c8283" width="500"/>
 <img src="https://github.com/user-attachments/assets/fc1a8f6c-8549-4503-a2c2-88f1b6af6207" width="500"/>
 
+
 - Firewall blocking action
 <img src="https://github.com/user-attachments/assets/8167740a-fabd-45c2-9a95-f9a7522d6cd4" width="500"/>
+
 
 And so, we carried out our first lab—simple, yet highly illuminating—covering the basics of a day in the life of a SOC Analyst 1.
  
