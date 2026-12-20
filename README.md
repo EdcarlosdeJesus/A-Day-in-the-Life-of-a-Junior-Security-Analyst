@@ -45,7 +45,7 @@ The first step was reviewing the available security alerts and tickets.
 
 The objective was to identify suspicious authentication activity and determine whether any event required further investigation.
 
-![Alert Review](https://github.com/user-attachments/assets/6a0b30bc-761d-4934-bc85-c033aecf1062)
+<img src="https://github.com/user-attachments/assets/6a0b30bc-761d-4934-bc85-c033aecf1062" width="500"/>
 
 ---
 
