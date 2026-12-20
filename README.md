@@ -59,7 +59,7 @@ During the alert investigation, a malicious source IP address was identified.
 221.181.185.159
 ```
 
-![Malicious IP Identification](https://github.com/user-attachments/assets/c782407d-1ff2-4297-a699-bc9506953aa7)
+<img src="https://github.com/user-attachments/assets/c782407d-1ff2-4297-a699-bc9506953aa7" width="500"/>
 
 The IP address was associated with suspicious authentication activity.
 
@@ -113,9 +113,9 @@ After determining that the event required further investigation, the incident wa
 SOC Team Lead
 ```
 
-![Incident Escalation](https://github.com/user-attachments/assets/294b27fd-612f-4317-af58-3552656c8283)
+<img src="https://github.com/user-attachments/assets/294b27fd-612f-4317-af58-3552656c8283" width="500"/>
 
-![Event Escalation](https://github.com/user-attachments/assets/fc1a8f6c-8549-4503-a2c2-88f1b6af6207)
+<img src="https://github.com/user-attachments/assets/fc1a8f6c-8549-4503-a2c2-88f1b6af6207" width="500"/>
 
 Escalation is an important part of a SOC Tier 1 workflow.
 
@@ -160,7 +160,7 @@ After receiving authorization to block the malicious IP address, the containment
 221.181.185.159
 ```
 
-![Firewall Block](https://github.com/user-attachments/assets/8167740a-fabd-45c2-9a95-f9a7522d6cd4)
+<img src="https://github.com/user-attachments/assets/8167740a-fabd-45c2-9a95-f9a7522d6cd4" width="500"/>
 
 The firewall rule prevented further communication from the identified malicious source.
 
