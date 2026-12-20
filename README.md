@@ -166,6 +166,12 @@ The firewall rule prevented further communication from the identified malicious 
 
 This represents the **containment phase** of the incident response process.
 
+And so, we carried out our first lab—simple, yet highly illuminating—covering the basics of a day in the life of a SOC Analyst 1.
+ 
+<img src="https://github.com/user-attachments/assets/453f1952-3826-4aab-abc3-441d6a76874a" width="500"/>
+
+Screenshots are included throughout the investigation to document the analyst's actions and findings.
+
 ---
 
 ## Incident Timeline
@@ -320,36 +326,6 @@ The laboratory also demonstrates the importance of knowing when to escalate an e
 For a Junior SOC Analyst, recognizing the limits of their authorization and escalation path is an important operational skill.
 
 ---
-
-## Evidence
-
-The following evidence was collected during the investigation:
-
-- Initial security alert
-<img src="https://github.com/user-attachments/assets/6a0b30bc-761d-4934-bc85-c033aecf1062 " width="500"/>
-
-  
-- Malicious IP identification
-<img src="https://github.com/user-attachments/assets/c782407d-1ff2-4297-a699-bc9506953aa7" width="500"/>
-
- 
-- Authentication activity
-<img src="https://github.com/user-attachments/assets/294b27fd-612f-4317-af58-3552656c8283" width="500"/>
-<img src="https://github.com/user-attachments/assets/fc1a8f6c-8549-4503-a2c2-88f1b6af6207" width="500"/>
-
-
-- Firewall blocking action
-<img src="https://github.com/user-attachments/assets/8167740a-fabd-45c2-9a95-f9a7522d6cd4" width="500"/>
-
-
-And so, we carried out our first lab—simple, yet highly illuminating—covering the basics of a day in the life of a SOC Analyst 1.
- 
-<img src="https://github.com/user-attachments/assets/453f1952-3826-4aab-abc3-441d6a76874a" width="500"/>
-
-Screenshots are included throughout the investigation to document the analyst's actions and findings.
-
----
-
 ## Conclusion
 
 This laboratory simulated a basic **SOC Tier 1 incident investigation**, beginning with alert review and ending with containment.
