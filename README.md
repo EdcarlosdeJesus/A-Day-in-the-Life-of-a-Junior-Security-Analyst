@@ -1,12 +1,12 @@
-# Um dia na vida de um Analista de Segurança Júnior (Associado)
+# A Day in the Life of a Junior (Associate) Security Analyst
 
-- A primeira coisa que quase todo analista de segurança júnior (associado) faz em seu turno é examinar os tíquetes para ver se algum alerta foi gerado.
+- The first thing almost every junior (associate) security analyst does at the start of their shift is check the tickets to see if any alerts have been generated.
 
  <img src="https://github.com/user-attachments/assets/6a0b30bc-761d-4934-bc85-c033aecf1062 " width="500"/>
 
 ---
 
-➡️ Qual era o endereço IP malicioso nos alertas?
+➡️ What was the malicious IP address in the alerts?
 
   - 221.181.185.159
 
@@ -14,32 +14,32 @@
 
 
 ---
-  Não devemos nos preocupar muito se foi uma tentativa de autenticação com falha, mas você provavelmente notou a tentativa de autenticação bem-sucedida do endereço IP malicioso. Vamos declarar um pequeno evento de incidente e escalá-lo.
+We shouldn't be too concerned about a failed authentication attempt, but you likely noticed the successful authentication attempt from the malicious IP address. Let’s declare a minor incident and escalate it.
 
-➡️ Para quem você encaminhou o evento associado ao endereço IP malicioso?
- - SOC Team Lead
+➡️ To whom did you forward the event associated with the malicious IP address? 
+- SOC Team Lead
 
 <img src="https://github.com/user-attachments/assets/294b27fd-612f-4317-af58-3552656c8283" width="500"/>
 <img src="https://github.com/user-attachments/assets/fc1a8f6c-8549-4503-a2c2-88f1b6af6207" width="500"/>
 
 
-🔰 *Curiosidade*
+🔰 *Did you know?*
 
-Existem muitos bancos de dados de código aberto por aí, como *AbuseIPDB*, *Cisco Talos Intelligence*, onde você pode executar uma verificação de reputação e localização para o endereço IP. A maioria dos analistas de segurança usa essas ferramentas para ajudá-los com investigações de alerta. Você também pode tornar a Internet mais segura relatando os IPs maliciosos, por exemplo, no *AbuseIPDB*. 
+There are many open-source databases available, such as *AbuseIPDB* and *Cisco Talos Intelligence*, where you can check the reputation and location of an IP address. Most security analysts use these tools to assist with alert investigations. You can also help make the Internet safer by reporting malicious IPs—for example, via *AbuseIPDB*.
 
 ---
 
-🔰 *Instrução*
+🔰 *Instructions*
 
- - Você obteve permissão para bloquear o endereço IP malicioso, e agora pode prosseguir e implementar a regra de bloqueio. Bloqueie o endereço IP malicioso no firewall e descubra qual mensagem eles deixaram para você.
- Na imagem a baixo fizemos o bloqueio do ip malicioso no Firewall.
+- You have been granted permission to block the malicious IP address; you may now proceed to implement the block rule. Block the malicious IP address in the firewall and discover the message left for you.
+In the image below, we have blocked the malicious IP in the firewall.
 
 <img src="https://github.com/user-attachments/assets/8167740a-fabd-45c2-9a95-f9a7522d6cd4" width="500"/>
 
 
 ---
 
- Assim realizamos nosso primeiro lab simples mas bem esclarecedor sobre o básico no dia de uma Analista soc 1.
+And so, we carried out our first lab—simple, yet highly illuminating—covering the basics of a day in the life of a SOC Analyst 1.
  
 <img src="https://github.com/user-attachments/assets/453f1952-3826-4aab-abc3-441d6a76874a" width="500"/>
 
