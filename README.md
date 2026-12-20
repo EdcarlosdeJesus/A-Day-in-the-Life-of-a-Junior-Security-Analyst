@@ -268,8 +268,8 @@ Potential areas for further validation include:
 
 | Observed Activity | MITRE ATT&CK |
 |---|---|
-| Successful authentication from suspicious source | T1078 — Valid Accounts *(to be validated)* |
-| External authentication activity | T1133 — External Remote Services *(to be validated)* |
+| Successful authentication from suspicious source | T1078 — Valid Accounts   |
+| External authentication activity | T1133 — External Remote Services   |
 
 > MITRE ATT&CK mappings should be validated against the exact evidence available in the environment rather than inferred solely from the alert.
 
@@ -326,10 +326,10 @@ For a Junior SOC Analyst, recognizing the limits of their authorization and esca
 The following evidence was collected during the investigation:
 
 - Initial security alert
-   <img src="https://github.com/user-attachments/assets/6a0b30bc-761d-4934-bc85-c033aecf1062 " width="500"/>
+<img src="https://github.com/user-attachments/assets/6a0b30bc-761d-4934-bc85-c033aecf1062 " width="500"/>
   
 - Malicious IP identification
- <img src="https://github.com/user-attachments/assets/c782407d-1ff2-4297-a699-bc9506953aa7" width="500"/>
+<img src="https://github.com/user-attachments/assets/c782407d-1ff2-4297-a699-bc9506953aa7" width="500"/>
  
 - Authentication activity
 <img src="https://github.com/user-attachments/assets/294b27fd-612f-4317-af58-3552656c8283" width="500"/>
@@ -337,6 +337,10 @@ The following evidence was collected during the investigation:
 
 - Firewall blocking action
 <img src="https://github.com/user-attachments/assets/8167740a-fabd-45c2-9a95-f9a7522d6cd4" width="500"/>
+
+And so, we carried out our first lab—simple, yet highly illuminating—covering the basics of a day in the life of a SOC Analyst 1.
+ 
+<img src="https://github.com/user-attachments/assets/453f1952-3826-4aab-abc3-441d6a76874a" width="500"/>
 
 Screenshots are included throughout the investigation to document the analyst's actions and findings.
 
@@ -367,9 +371,7 @@ This lab strengthened my practical understanding of **security alert triage, IOC
 
 ---
 
-And so, we carried out our first lab—simple, yet highly illuminating—covering the basics of a day in the life of a SOC Analyst 1.
- 
-<img src="https://github.com/user-attachments/assets/453f1952-3826-4aab-abc3-441d6a76874a" width="500"/>
+
 
 
 
